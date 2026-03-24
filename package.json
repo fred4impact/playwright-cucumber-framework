@@ -1,0 +1,19 @@
+{
+  "name": "playwright-cucumber-js",
+  "scripts": {
+    "pretest": "npx playwright install",
+    "test": "cucumber-js",
+    "test:parallel": "cucumber-js --parallel 4",
+    "test:headed": "HEADLESS=false cucumber-js"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.0.0",
+    "@playwright/test": "^1.40.0",
+    "allure-commandline": "^2.38.1",
+    "allure-cucumberjs": "^3.6.0"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.3.0",
+    "dotenv": "^17.3.1"
+  }
+}
